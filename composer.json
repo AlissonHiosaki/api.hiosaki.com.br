@@ -1,0 +1,7 @@
+{
+    "require": {
+        "phpmailer/phpmailer": "^7.1",
+        "league/oauth2-client": "^2.9",
+        "spomky-labs/otphp": "^11.5"
+    }
+}

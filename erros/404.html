@@ -1,0 +1,69 @@
+<?php
+require_once __DIR__ . '/config.php';
+?>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>503 - Serviço indisponível</title>
+    <link rel="icon" href="https://cdn.hiosaki.com.br/logos/favicon.png">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background:
+                radial-gradient(circle at top left, #1d6eca33, transparent 30%),
+                radial-gradient(circle at bottom right, #a959f533, transparent 30%),
+                #0a0e1a;
+        }
+
+        .glass {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(16px);
+            border: 1px solid #ffffff1a;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center text-white px-4">
+    <div class="glass max-w-xl w-full rounded-[40px] p-8 md:p-12 shadow-3xl text-center">
+        <!-- Ícone -->
+        <div class="flex justify-center mb-6">
+            <div class="w-24 h-24 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center">
+                <i class="bi bi-tools text-blue-400 text-5xl"></i>
+            </div>
+        </div>
+        <!-- Código -->
+        <h1 class="text-7xl md:text-8xl font-black text-white drop-shadow-lg">
+            503
+        </h1>
+        <!-- Título -->
+        <h2 class="mt-4 text-2xl md:text-3xl font-bold">
+           Serviço indisponível
+        </h2>
+        <!-- Texto -->
+        <p class="mt-4 text-gray-300 leading-relaxed">
+          O sistema está temporariamente em manutenção.
+        </p>
+        <!-- Botões -->
+        <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+           <!-- <a href="/login"
+            class="bg-blue-600/40 border border-blue-300/30 hover:bg-blue-700/30 px-6 py-3 rounded-3xl transition">
+            <i class="bi bi-box-arrow-in-right"></i>
+            Login
+            </a> -->
+            <button onclick="location.reload()"
+                    class="px-6 py-3 rounded-3xl bg-blue-500/40 hover:bg-blue-500/30 border border-white/10 transition-all duration-300 font-semibold">
+                <i class="bi bi-arrow-clockwise"></i>
+                Atualizar
+            </button>
+        </div>
+        <!-- Rodapé -->
+        <div class="mt-10 text-sm text-gray-400 text-center">
+    © <?= date('Y') ?> <?= htmlspecialchars(NOME_SISTEMA) ?>
+        </div>
+    </div>
+</body>
+</html>

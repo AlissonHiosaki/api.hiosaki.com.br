@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>API</title>
+  <style>
+    body {
+      color: #000;
+      background: #fff;
+      margin: 0;
+      font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    .container {
+      height: 100vh;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wrapper {
+      line-height: 48px;
+    }
+
+    .api-title {
+      display: inline-block;
+      margin: 0 20px 0 0;
+      padding-right: 23px;
+      font-size: 24px;
+      font-weight: 500;
+      vertical-align: top;
+      border-right: 1px solid rgba(0, 0, 0, 0.3);
+    }
+
+    .api-desc {
+      display: inline-block;
+      text-align: left;
+    }
+
+    .api-desc h2 {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 48px;
+      margin: 0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        color: #fff;
+        background: #000;
+      }
+
+      .api-title {
+        border-right: 1px solid rgba(255, 255, 255, 0.3);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="wrapper">
+      <h1 class="api-title">API</h1>
+      <div class="api-desc">
+        <h2 id="domain">https://seudominio.com.br</h2>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Preenche automaticamente com o domínio que o usuário acessou
+    if (window.location.host) {
+      document.getElementById("domain").textContent = window.location.host;
+      document.title = "API • " + window.location.host;
+    }
+  </script>
+</body>
+</html>
